@@ -1,3 +1,4 @@
+
 import { Database, Globe, Layers, Mail, Smartphone, Terminal } from 'lucide-react'
 import { SiTelegram } from 'react-icons/si'
 import CONSTANTS from '@/lib/constants'
@@ -6,7 +7,7 @@ import { Column, Heading } from '@trash-kit/ui'
 
 export default {
   seo: {
-    description: 'Hello, World!',
+    description: 'Software developer focused on web, Android, backend, and Linux systems.',
     keywords: [
       'budchirp',
       'who is budchirp',
@@ -27,10 +28,6 @@ export default {
       repo: 'budchirp/twodo'
     },
     {
-      name: 'Trash Services',
-      repo: 'budchirp/trash-web'
-    },
-    {
       name: 'Zep Language',
       repo: 'budchirp/zep-lang'
     },
@@ -40,38 +37,35 @@ export default {
     }
   ],
 
-  servicesDescription:
-    'Need help with a project, server setup, or a full app build? Here is what I can build, fix, or optimize for you:',
-
   services: [
     {
-      title: 'Linux Support',
+      title: 'Linux & Systems Administration',
       description:
-        'Server setup, shell scripting, performance tuning, and troubleshooting Linux systems to keep everything running reliably.',
+        'Linux server administration, system configuration, shell scripting, automation, and troubleshooting.',
       icon: <Terminal />
     },
     {
-      title: 'Android App Dev & Design',
+      title: 'Android Development',
       description:
-        'Native Android development in Kotlin and Java, covering both core application logic and clean mobile UI design.',
+        'Native Android application development with Kotlin, including application architecture, UI implementation, and platform integration.',
       icon: <Smartphone />
     },
     {
-      title: 'Web Dev & Design',
+      title: 'Web Development',
       description:
-        'Responsive frontend development using React, Next.js, and TypeScript, built to be clean, fast, and accessible.',
+        'Frontend development with React, Next.js, and TypeScript, building responsive and maintainable web applications.',
       icon: <Globe />
     },
     {
       title: 'Backend Development',
       description:
-        'Designing REST and GraphQL APIs, database management, and server-side code built for reliability and performance.',
+        'Developing server-side applications and REST APIs, working with database design, data management, and application logic.',
       icon: <Database />
     },
     {
-      title: 'Full Stack Dev',
+      title: 'Full-Stack Development',
       description:
-        'Building complete applications from database models and backend services to the user interface on the frontend.',
+        'Developing complete applications across the frontend, backend, and database layers, from initial implementation to deployment.',
       icon: <Layers />
     }
   ],
@@ -83,9 +77,12 @@ export default {
       </Heading>
 
       <p className='text-content-secondary leading-relaxed'>
-        Developer with over five years of experience building web, mobile, and backend applications.
-        I handle everything from low-level systems and backend APIs to polished mobile interfaces,
-        focused on clear code that works well and is easy to maintain.
+        Software developer with over five years of experience in web,
+        Android, and backend development. I primarily work with Kotlin,
+        TypeScript, and modern web technologies, with additional experience
+        in Linux system administration and server-side development.
+        I focus on writing maintainable software and building practical
+        solutions across different platforms.
       </p>
     </Column>
   ),

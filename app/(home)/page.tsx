@@ -67,8 +67,6 @@ const Page: React.FC = async (): Promise<React.ReactNode> => {
             divider={false}
             title={
               <Column className='md:w-2/3 gap-4'>
-                <Tag color='secondary'>Open to New Opportunities</Tag>
-
                 <Column>
                   <Heading size='h2'>Hi, It's me</Heading>
                   <Heading className='-ml-0.5 text-accent' size='h1'>
@@ -96,9 +94,7 @@ const Page: React.FC = async (): Promise<React.ReactNode> => {
           <Section
             className='mt-0'
             title={<Heading size='h2'>Services</Heading>}
-            description={
-              <Text className='text-content-secondary max-w-2xl'>{data.servicesDescription}</Text>
-            }
+          
           >
             <Grid>
               {data.services.map((service, index) => (
@@ -131,7 +127,7 @@ const Page: React.FC = async (): Promise<React.ReactNode> => {
 
       <Section>
         <Container>
-          <Section className='mt-0' title={<Heading size='h2'>Personal Projects</Heading>}>
+          <Section className='mt-0' title={<Heading size='h2'>Projects</Heading>}>
             <Grid>
               {projects.map((project) => {
                 const random = colors.keys().toArray()

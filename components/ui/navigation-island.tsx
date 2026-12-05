@@ -42,14 +42,13 @@ const NavigationIslandItem: React.FC<NavigationIslandItemProps> = ({
     <Link href={link.url}>
       <Box
         className={cn(
-          'rounded-2xl group transition-all duration-300',
+          'rounded-2xl transition-all duration-300',
           isActive
-            ? 'bg-surface-accent/25 text-surface-content-accent border-outline-accent/25'
-            : 'bg-surface-primary/50'
+            ? 'bg-surface-accent/25 border-outline-accent/25'
+            : 'bg-surface-primary/50 hover:bg-surface-accent/25 hover:text-surface-content-accent hover:border-outline-accent/25'
         )}
       >
         <BoxContent
-          className={cn(isActive ? 'opacity-100' : 'opacity-50 group-hover:opacity-100')}
           padding='sm'
         >
           <Center className='size-8 aspect-square'>{link.icon}</Center>
@@ -86,7 +85,7 @@ export const NavigationIsland: React.FC = (): React.ReactNode => {
         isVisible ? 'translate-y-0 ease-out' : 'translate-y-32 pointer-events-none ease-in'
       )}
     >
-      <Box className='w-fit backdrop-blur bg-surface-secondary/75 shadow-2xl'>
+      <Box className='w-fit backdrop-blur bg-surface-secondary/50 shadow-2xl'>
         <BoxContent padding='sm'>
           <Row className='h-full gap-2 justify-between'>
             {links.map((link, index) => (
