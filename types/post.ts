@@ -1,5 +1,4 @@
 export type PostFrontMatter = {
-  slug: string
   title: string
   description: string
   date: string
@@ -9,7 +8,7 @@ export type PostFrontMatter = {
 export type PostBody = string
 
 export type BlogPost = Omit<PostFrontMatter, 'date'> & {
-  id: string
+  slug: string
   body: PostBody
   date: Date
 }

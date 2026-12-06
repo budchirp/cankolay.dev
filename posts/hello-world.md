@@ -1,8 +1,7 @@
 ---
-slug: hello-world
+
 title: Hello, World!
-description: First post of this blog!
-date: 2023-09-05T11:13:33.674Z
+date: 2023-09-05T00:00:00.000Z
 image: /assets/bebek.jpg
 ---
 

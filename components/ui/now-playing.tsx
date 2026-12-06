@@ -38,7 +38,7 @@ export const NowPlaying: React.FC = () => {
   }, [])
 
   return (
-    <Box className='relative overflow-visible! hover:scale-105 ease-out'>
+    <Box className='relative'>
       <div className='absolute left-0 top-0 blur-2xl opacity-50 w-full h-3/4 xs:h-full xs:w-1/6'>
         {song?.image && (
           <Image
