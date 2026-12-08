@@ -102,7 +102,7 @@ const RootLayout: React.FC<LayoutProps> = ({ children }: LayoutProps): React.Rea
         <div className='relative z-10 size-full'>
           <Sidebar />
 
-          <div className='pl-18 md:pl-64'>
+          <div className='pl-14 md:pl-64'>
             <main id='main' className='w-full min-h-screen'>
               {children}
             </main>

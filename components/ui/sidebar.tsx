@@ -22,17 +22,17 @@ function SidebarNavigation({ showLabels, onToggle }: SidebarNavigationProps) {
   const pathname = usePathname()
 
   return (
-    <Column className='size-full gap-4 p-4'>
+    <Column className='size-full gap-4 p-2'>
       <Button
         color='secondary'
         className='md:opacity-0 md:invisible'
         shape='circle'
         onClick={onToggle}
       >
-        {showLabels ? <PanelLeftClose className='size-5' /> : <PanelLeftOpen className='size-5' />}
+        {showLabels ? <PanelLeftClose className='size-4' /> : <PanelLeftOpen className='size-4' />}
       </Button>
 
-      <nav className='flex flex-col gap-1.5'>
+      <nav className='flex flex-col gap-2'>
         {links.map(({ label, icon, href }) => {
           const isActive = pathname === href || (href !== '/' && pathname.startsWith(`${href}/`))
 
@@ -42,7 +42,7 @@ function SidebarNavigation({ showLabels, onToggle }: SidebarNavigationProps) {
               href={href}
               title={label}
               className={cn(
-                'flex gap-2 h-10 w-full active:scale-97 min-w-0 items-center rounded-2xl border p-2 transition-all duration-300',
+                'flex gap-2 h-10 w-full active:scale-97 min-w-0 items-center rounded-2xl border p-1.5 transition-all duration-300',
                 isActive
                   ? 'border-outline-accent/25 bg-surface-accent/25 text-content-primary'
                   : 'border-outline text-content-tertiary hover:border-outline-hover hover:bg-surface-tertiary hover:text-content-primary'
@@ -74,9 +74,9 @@ export function Sidebar() {
     <aside
       className={cn(
         'fixed inset-y-0 left-0 z-40 flex flex-col overflow-hidden',
-        'border-r border-outline bg-surface-secondary backdrop-blur-none',
+        'border-r border-outline bg-surface-primary backdrop-blur-none',
         'transition-all duration-300 ease-in-out',
-        isExpanded ? 'w-64 bg-surface-secondary/75 backdrop-blur-xl' : 'w-18',
+        isExpanded ? 'w-64 bg-surface-primary/75 backdrop-blur-xl' : 'w-14',
         'md:w-64'
       )}
     >
