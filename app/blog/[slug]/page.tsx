@@ -25,38 +25,36 @@ const Page: React.FC<DynamicPageProps> = async ({ params }: DynamicPageProps) =>
   const content = await markdownToReact(post.body)
 
   return (
-    <Column>
-      <Section>
-        <Container>
-          <Section
-            title={
-              <Column className='gap-4'>
-                <Center className='relative aspect-video overflow-hidden w-full rounded-2xl'>
-                  <Image
-                    className='w-full object-cover aspect-video'
-                    width={640}
-                    height={360}
-                    alt={post.title}
-                    src={post.image}
-                  />
-                </Center>
+    <Section>
+      <Container>
+        <Section
+          title={
+            <Column className='gap-4'>
+              <Center className='relative aspect-video overflow-hidden w-full rounded-2xl'>
+                <Image
+                  className='w-full object-cover aspect-video'
+                  width={1280}
+                  height={720}
+                  alt={post.title}
+                  src={post.image}
+                />
+              </Center>
 
-                <Heading className='wrap-break-word' size='h2'>
-                  {post.title}
-                </Heading>
-              </Column>
-            }
-            description={
-              <Row className='text-content-secondary gap-1 font-medium'>
-                <Calendar className='size-5' /> <p>{Hourglass.formatDate(post.date)}</p>
-              </Row>
-            }
-          >
-            {content}
-          </Section>
-        </Container>
-      </Section>
-    </Column>
+              <Heading className='wrap-break-word' size='h2'>
+                {post.title}
+              </Heading>
+            </Column>
+          }
+          description={
+            <Row className='text-content-secondary gap-1 font-medium'>
+              <Calendar className='size-5' /> <p>{Hourglass.formatDate(post.date)}</p>
+            </Row>
+          }
+        >
+          {content}
+        </Section>
+      </Container>
+    </Section>
   )
 }
 

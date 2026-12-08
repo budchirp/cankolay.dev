@@ -9,10 +9,10 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
-    "@trash-kit/ui": "^3.0.0",
-    "lucide-react": "^1.88.0",
+    "@trash-kit/ui": "^3.0.1",
+    "lucide-react": "^1.89.0",
     "minisearch": "^7.2.0",
-    "next": "16.5.0",
+    "next": "16.5.1",
     "next-mdx-remote": "^6.0.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
-    "@shikijs/transformers": "^4.6.0",
+    "@shikijs/transformers": "^4.6.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
     "@types/node": "26.6.11",
@@ -31,7 +31,7 @@
     "rehype-autolink-headings": "^7.1.0",
     "rehype-slug": "^6.0.0",
     "remark-gfm": "^4.0.1",
-    "shiki": "^4.6.0",
+    "shiki": "^4.6.1",
     "tailwindcss": "^4.3.5",
     "typescript": "7.0.2"
   }

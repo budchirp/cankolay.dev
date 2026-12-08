@@ -1,4 +1,3 @@
-
 import { Database, Globe, Layers, Mail, Smartphone, Terminal } from 'lucide-react'
 import { SiTelegram } from 'react-icons/si'
 import CONSTANTS from '@/lib/constants'
@@ -24,6 +23,10 @@ export default {
 
   projects: [
     {
+      name: 'UniByte',
+      repo: 'budchirp/unibyte.app'
+    },
+    {
       name: 'TwoDo',
       repo: 'budchirp/twodo'
     },
@@ -41,31 +44,30 @@ export default {
     {
       title: 'Linux & Systems Administration',
       description:
-        'Linux server administration, system configuration, shell scripting, automation, and troubleshooting.',
+        'Linux server administration, system configuration, shell scripting, automation and troubleshooting',
       icon: <Terminal />
     },
     {
       title: 'Android Development',
-      description:
-        'Native Android application development with Kotlin, including application architecture, UI implementation, and platform integration.',
+      description: 'Native Android application development with Kotlin',
       icon: <Smartphone />
     },
     {
       title: 'Web Development',
       description:
-        'Frontend development with React, Next.js, and TypeScript, building responsive and maintainable web applications.',
+        'Frontend development with React, Next.js and TypeScript, building responsive and maintainable web applications',
       icon: <Globe />
     },
     {
       title: 'Backend Development',
       description:
-        'Developing server-side applications and REST APIs, working with database design, data management, and application logic.',
+        'Developing server-side applications and REST APIs, working with database design, data management and application logic',
       icon: <Database />
     },
     {
       title: 'Full-Stack Development',
       description:
-        'Developing complete applications across the frontend, backend, and database layers, from initial implementation to deployment.',
+        'Developing complete applications across the frontend, backend, and database layers, from initial implementation to deployment',
       icon: <Layers />
     }
   ],
@@ -77,12 +79,10 @@ export default {
       </Heading>
 
       <p className='text-content-secondary leading-relaxed'>
-        Software developer with over five years of experience in web,
-        Android, and backend development. I primarily work with Kotlin,
-        TypeScript, and modern web technologies, with additional experience
-        in Linux system administration and server-side development.
-        I focus on writing maintainable software and building practical
-        solutions across different platforms.
+        Software developer with over five years of experience in web, Android and backend
+        development. I primarily work with Kotlin, TypeScript and modern web technologies, with
+        additional experience in Linux system administration and server-side development. I focus on
+        writing maintainable software and building practical solutions across different platforms.
       </p>
     </Column>
   ),

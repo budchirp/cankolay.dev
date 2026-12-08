@@ -1,7 +1,7 @@
 import type React from 'react'
 
 import { Google_Sans, JetBrains_Mono } from 'next/font/google'
-import { NavigationIsland } from '@/components/ui/navigation-island'
+import { Sidebar } from '@/components/ui/sidebar'
 import { Footer } from '@/components/ui/footer'
 import Script from 'next/script'
 import data from '@/lib/data'
@@ -100,13 +100,15 @@ const RootLayout: React.FC<LayoutProps> = ({ children }: LayoutProps): React.Rea
         </div>
 
         <div className='relative z-10 size-full'>
-          <NavigationIsland />
+          <Sidebar />
 
-          <main id='main' className='w-full min-h-screen'>
-            {children}
-          </main>
+          <div className='pl-18 md:pl-64'>
+            <main id='main' className='w-full min-h-screen'>
+              {children}
+            </main>
 
-          <Footer />
+            <Footer />
+          </div>
         </div>
 
         <Script

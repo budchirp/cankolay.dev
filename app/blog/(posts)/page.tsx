@@ -106,7 +106,7 @@ const Page: React.FC<DynamicPageProps> = async ({ searchParams }: DynamicPagePro
                           <Box clickable>
                             <Center className='relative aspect-video w-full overflow-hidden'>
                               <Image
-                                className='aspect-video object-cover transition duration-500 ease-out hover:scale-105'
+                                className='aspect-video object-cover'
                                 width={640}
                                 height={360}
                                 alt={post.title}
@@ -130,11 +130,7 @@ const Page: React.FC<DynamicPageProps> = async ({ searchParams }: DynamicPagePro
                                   <Text className='text-content-secondary'>{post.description}</Text>
                                 </Column>
                               </Column>
-                            </BoxContent>
 
-                            <Divider />
-
-                            <BoxContent>
                               <Button className='w-full'>Read more</Button>
                             </BoxContent>
                           </Box>
