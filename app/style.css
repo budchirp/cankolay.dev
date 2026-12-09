@@ -32,8 +32,8 @@
   --color-gray-400: oklch(0.7 0.001 295);
   --color-gray-500: oklch(0.5 0.001 295);
   --color-gray-600: oklch(0.4 0.02 295);
-  --color-gray-680: oklch(0.35 0.02 295);
-  --color-gray-690: oklch(0.25 0.02 295);
+  --color-gray-680: oklch(0.35 0.04 300);
+  --color-gray-690: oklch(0.25 0.04 300);
   --color-gray-700: oklch(0.20 0.02 295);
   --color-gray-800: oklch(0.17 0.02 295);
   --color-gray-900: oklch(0.13 0.02 295);

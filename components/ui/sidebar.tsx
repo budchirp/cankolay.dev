@@ -22,7 +22,7 @@ function SidebarNavigation({ showLabels, onToggle }: SidebarNavigationProps) {
   const pathname = usePathname()
 
   return (
-    <Column className='size-full gap-4 p-2'>
+    <Column className='size-full gap-4 p-2 md:p-4'>
       <Button
         color='secondary'
         className='md:opacity-0 md:invisible'
